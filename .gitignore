@@ -1,0 +1,35 @@
+# ── Ortam değişkenleri ────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ── Sanal ortam ───────────────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Üretilen veri (yeniden üretilebilir) ──────────────────────────────────────
+data/
+logs/
+*.log
+*.sqlite3
+chroma.sqlite3
+
+# ── Editör / IDE ──────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+.claude/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+._*
